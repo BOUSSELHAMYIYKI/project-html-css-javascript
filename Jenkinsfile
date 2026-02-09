@@ -10,7 +10,7 @@ pipeline {
             steps {
                 echo "Cloning GitHub repository..."
                 // Remplace l'URL par ton dépôt GitHub
-                git branch: 'main', url: 'https://github.com/TON_UTILISATEUR/TON_REPO.git'
+                git branch: 'main',  url: 'git@github.com:BOUSSELHAMYIYKI/project-html-css-javascript.git'
             }
         }
 
